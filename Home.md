@@ -8,7 +8,7 @@ This GITHUB-REPO is a testbed for a special kind of Modern C++ CORE LANGUAGE-ext
 * named_loop_up(id, N, ...){}
 * named_loop_down(id, N, ..){}
 
-With optional opt-opration expressions. N should be of integral type. These new COMPOUNDs can be easily imlemented via the cpp-preprocessor.
+With optional post-operation expressions. N should be of integral type. These new COMPOUNDs can be easily imlemented via the cpp-preprocessor.
 
 ## Example: matrix_copy with stride
 more examples: https://github.com/F-Haferkorn/ogis-modern-cxx-future-cpp/tree/master/future-cpp-loop/ogis-cpp-loop.examples/examples
@@ -23,8 +23,15 @@ more examples: https://github.com/F-Haferkorn/ogis-modern-cxx-future-cpp/tree/ma
 >           return tgt;
 >     }
 
-Advantages With recent compilers this gives no really speed advantage, but is no way slower than a full for(;;){} iteration.
+Advantages:
+* With recent compilers this gives not really a speed advantage, but is no way slower than a full for(;;){} iteration.
+* It increases readability.
+* It raises tachability. One of the first things  learning C is the for(;;) Compound- statement.
+     * Assignment, Boolean Expressions and Increment are heavy stuff for the younger audience.
+     * Pupils can earn the principle of iteration (using loop) without knowing about boolean algebra and conditions.
+* There are Assmembler Instruction sets like tDiguital Signal Processor TMS320, that allows Repetitions on a machjine code level.
 
-And it increases readability.
-
-Future C/C++ compilers can take advantage the reduced degree of freedom of the iteration and make e.g. heavily use of ALU-register operation of DSP-Architectures
+Future C/C++ compilers 
+* can take advantage the reduced degree of freedom of the iteration and 
+* could make heavily use of ALU-register operation of DSP-Architectures formulated 
+* post-operations like in **loop(N,src++, tgt++)**
