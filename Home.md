@@ -1,7 +1,7 @@
 # ogis-modern-cxx-future-cpp:
 This GITHUB-REPO is a testbed for a special kind of Modern C++ CORE LANGUAGE-extension.
 
-## **NEW** *loop()* - COMPOUND-statements s related to ITERATION
+## **NEW** *loop()* - COMPOUND-statements related to ITERATION
 
 * loop(N, ...){}
 * typed_loop(type, N, ...)
